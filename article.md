@@ -6,7 +6,7 @@ jupyter:
       extension: .md
       format_name: markdown
       format_version: '1.3'
-      jupytext_version: 1.19.6
+      jupytext_version: 1.19.7
   kernelspec:
     display_name: Python 3 (ipykernel)
     language: python
@@ -17,79 +17,85 @@ jupyter:
 # In Search of Truth: History of Education and the Use of GenAI, A Way To Train Reflective Teachers?!
 <!-- #endregion -->
 
-<!-- #region tags=["keywords"] -->
-**Keywords:** history of education; reflexivity; teacher training; cross-curricular skills.
-<!-- #endregion -->
-
-<!-- #region tags=["contributor"] -->
+<!-- #region editable=true slideshow={"slide_type": ""} tags=["contributor"] -->
 ### Giorgia Masoni [![orcid](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0000-0001-9129-5200) 
 giorgia.masoni@hepl.ch<br/>
 Haute Ecole Pédagogique Vaud
 <!-- #endregion -->
 
-<!-- #region tags=["contributor"] -->
+<!-- #region editable=true slideshow={"slide_type": ""} tags=["contributor"] -->
 ### Gaëlle Martin [![orcid](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0009-0002-5779-4166) 
 
 gaelle.martin@hepl.ch<br/>
 Haute Ecole Pédagogique Vaud
 <!-- #endregion -->
 
-<!-- #region tags=["contributor"] -->
+<!-- #region editable=true slideshow={"slide_type": ""} tags=["contributor"] -->
 ### Emmanuelle Vollenweider
 
 emmanuelle.vollenweider@hepl.ch<br/>
 Haute Ecole Pédagogique Vaud
 <!-- #endregion -->
 
-<!-- #region tags=["contributor"] -->
+<!-- #region editable=true slideshow={"slide_type": ""} tags=["contributor"] -->
 ### Nicolas Perrin [![orcid](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0000-0001-9087-3793) 
 
 nicolas.perrin@hepl.ch<br/>
 Haute Ecole Pédagogique Vaud
 <!-- #endregion -->
 
-<!-- #region tags=["contributor"] -->
+<!-- #region editable=true slideshow={"slide_type": ""} tags=["contributor"] -->
 ### Marcel Grosjean [![orcid](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0000-0002-4635-4475) 
 
 marcel.grosjean@hepl.ch<br/>
 Haute Ecole Pédagogique Vaud
 <!-- #endregion -->
 
-<!-- #region tags=["contributor"] -->
+<!-- #region editable=true slideshow={"slide_type": ""} tags=["contributor"] -->
 ### Sabina Calastri [![orcid](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0009-0001-5835-9855) 
 
 sabina-giorgia.calastri@hepl.ch<br/>
 Haute Ecole Pédagogique Vaud
 <!-- #endregion -->
 
-<!-- #region tags=["contributor"] -->
+<!-- #region editable=true slideshow={"slide_type": ""} tags=["contributor"] -->
 ### David Piot [![orcid](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0000-0001-7126-3914) 
 
 david.piot@hepl.ch<br/>
 Haute Ecole Pédagogique Vaud
 <!-- #endregion -->
 
-<!-- #region tags=["contributor"] -->
+<!-- #region editable=true slideshow={"slide_type": ""} tags=["contributor"] -->
 ### Maxime Villet
 
 maxime.villet@hepl.ch<br/>
 Haute Ecole Pédagogique Vaud
 <!-- #endregion -->
 
-<!-- #region tags=["contributor"] -->
+<!-- #region editable=true slideshow={"slide_type": ""} tags=["contributor"] -->
 ### Laura Vita
 
 laura.vita@hepl.ch<br/>
 Haute Ecole Pédagogique Vaud
 <!-- #endregion -->
 
-<!-- #region tags=["copyright"] -->
+<!-- #region editable=true slideshow={"slide_type": ""} tags=["copyright"] -->
 [![cc-by-nc-nd](https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-nd/4.0/) 
 ©HEP-VD. Published by De Gruyter in cooperation with the University of Luxembourg Centre for Contemporary and Digital History. This is an Open Access article distributed under the terms of the [Creative Commons Attribution License CC-BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 <!-- #endregion -->
 
+<!-- #region editable=true slideshow={"slide_type": ""} tags=["keywords"] -->
+history of education, reflexivity, teacher training, cross-curricular skills
+<!-- #endregion -->
+
+<!-- #region editable=true slideshow={"slide_type": ""} tags=["abstract"] -->
+The emergence of Generative Artificial Intelligence (GenAI) challenges the epistemological foundations of knowledge production and raises new issues in teacher education. This article explores how the history of education can contribute to developing a critical, ethical, and reflexive professional posture among future teachers. Our approach builds on the tensions between the probabilistic logic of GenAI and the principles of historical critique, particularly source evaluation, contextualisation, cross-referencing, and bias identification. Rather than considering GenAI as a radical rupture, we argue for situating it within a longer history of educational technologies and pedagogical practices. Drawing on a Design-Based Research (DBR) approach, our research focuses on the design and iterative development of a training framework combining historical methods with the use of GenAI tools, particularly retrieval-augmented generation (RAG). This framework aims to foster constructive doubt by encouraging future teachers to question AI-generated historical narratives, examine their production processes, and reconsider the apparent self-evidence of their own professional practices. We thus position the history of education not merely as disciplinary content, but as a training lever for developing historically grounded, critically informed, and ethically responsible professional practices.
+<!-- #endregion -->
+
+<!-- #region editable=true slideshow={"slide_type": ""} -->
 ## Introduction
+<!-- #endregion -->
 
 <!-- #region citation-manager={"citations": {"h3i4e": [{"id": "22732367/CYYXJYJE", "source": "zotero"}], "o1gsd": [{"id": "22732367/5XVQRN76", "source": "zotero"}]}} -->
 Generative artificial intelligence (GenAI) models challenge researchers in the humanities and call on them to rethink their methods, subjects and critical stance (<cite id="h3i4e"><a href="#zotero%7C22732367%2FCYYXJYJE">(Clavert &#38; Muller, 2024)</a></cite>). Historians are invited to question the uses and implications of these technologies in the production of knowledge about the past (<cite id="o1gsd"><a href="#zotero%7C22732367%2F5XVQRN76">(Meadows &#38; Sternfeld, 2023)</a></cite>). The widespread use of GenAI tools by pupils and students in their education also introduces this tension into the field of teacher training. These issues invite those involved in tertiary education to consider how to encourage the development of a critical stance among their students  and, in our case, future teachers regarding GenAI.
